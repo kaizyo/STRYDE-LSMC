@@ -5,7 +5,7 @@ icon: clock-rotate-left
 
 # Historique des versions
 
-![HISTORIQUE DES VERSIONS](../.gitbook/assets/banner-versions.png)
+![HISTORIQUE DES VERSIONS](../images/banner-versions.png)
 
 {% hint style="info" %}
 **Une nouvelle version s'applique dès sa publication ici.** Les changements importants sont aussi annoncés en réunion de service.

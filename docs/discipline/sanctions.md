@@ -5,7 +5,7 @@ icon: gavel
 
 # Sanctions
 
-![SANCTIONS](../.gitbook/assets/banner-sanctions.png)
+![SANCTIONS](../images/banner-sanctions.png)
 
 Les sanctions du LSMC sont **internes au service** et se jouent en RP : convocation, entretien, courrier. Elles ne remplacent pas les sanctions du staff Stryde, qui restent indépendantes. Un comportement de joueur (insulte HRP, triche, abus de bug) relève d'un ticket au staff, pas de la hiérarchie du LSMC.
 

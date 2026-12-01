@@ -4,7 +4,7 @@
 Univers : la nuit Stryde (ciel étoilé, skyline) + les couleurs du logo LSMC
 (croix bleue, orbites vertes, ombre citron) et un tracé ECG en signature.
 
-Usage : python3 outils/gen_visuals.py docs/.gitbook/assets
+Usage : python3 outils/gen_visuals.py docs/images
 Le logo détouré doit se trouver dans ce dossier : lsmc-logo-transparent.png
 """
 import base64

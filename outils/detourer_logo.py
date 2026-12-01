@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Détoure le logo LSMC (fond blanc -> transparent) pour l'utiliser sur fond sombre.
 
-Usage : python3 outils/detourer_logo.py outils/source/logo-original.png docs/.gitbook/assets/lsmc-logo-transparent.png
+Usage : python3 outils/detourer_logo.py outils/source/logo-original.png docs/images/lsmc-logo-transparent.png
 """
 import sys
 

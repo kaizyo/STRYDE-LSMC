@@ -5,7 +5,7 @@ icon: clock
 
 # Le service au quotidien
 
-![LE SERVICE AU QUOTIDIEN](../.gitbook/assets/banner-quotidien.png)
+![LE SERVICE AU QUOTIDIEN](../images/banner-quotidien.png)
 
 {% columns %}
 {% column width="50%" %}

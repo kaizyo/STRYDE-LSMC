@@ -5,7 +5,7 @@ icon: clipboard-check
 
 # Les 10 règles d'or
 
-![LES 10 RÈGLES D'OR](.gitbook/assets/banner-essentiel.png)
+![LES 10 RÈGLES D'OR](images/banner-essentiel.png)
 
 Chaque règle renvoie à son article. Les articles portent une lettre par chapitre (`H` hiérarchie, `F` formation, `S` service, `I` intervention, `M` soins médicaux, `R` radio, `D` déontologie) : c'est avec ces numéros qu'on rédige un rapport ou qu'on prononce une sanction.
 

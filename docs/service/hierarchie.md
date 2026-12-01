@@ -5,7 +5,7 @@ icon: sitemap
 
 # Hiérarchie et grades
 
-![HIÉRARCHIE ET GRADES](../.gitbook/assets/banner-hierarchie.png)
+![HIÉRARCHIE ET GRADES](../images/banner-hierarchie.png)
 
 ## L'organigramme
 

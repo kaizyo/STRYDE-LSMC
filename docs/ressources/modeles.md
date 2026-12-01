@@ -5,7 +5,7 @@ icon: file-medical
 
 # Modèles de documents
 
-![MODÈLES DE DOCUMENTS](../.gitbook/assets/banner-modeles.png)
+![MODÈLES DE DOCUMENTS](../images/banner-modeles.png)
 
 Clique sur l'icône de copie en haut à droite d'un modèle, colle-le là où la direction l'a prévu, et remplis chaque ligne. Une ligne qui ne te concerne pas reçoit « — », elle ne disparaît pas.
 

@@ -5,7 +5,7 @@ icon: id-badge
 
 # Recrutement et formation
 
-![RECRUTEMENT ET FORMATION](../.gitbook/assets/banner-recrutement.png)
+![RECRUTEMENT ET FORMATION](../images/banner-recrutement.png)
 
 ## Les conditions d'entrée
 

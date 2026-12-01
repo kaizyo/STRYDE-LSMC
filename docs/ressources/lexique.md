@@ -5,7 +5,7 @@ icon: book-medical
 
 # Lexique
 
-![LEXIQUE](../.gitbook/assets/banner-lexique.png)
+![LEXIQUE](../images/banner-lexique.png)
 
 Les termes généraux du RP (metagaming, powergaming, fear RP…) sont dans le lexique de Stryde RP. Ici, uniquement ce qui est propre au LSMC.
 

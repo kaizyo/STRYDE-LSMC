@@ -5,7 +5,7 @@ icon: walkie-talkie
 
 # Radio et codes
 
-![RADIO ET CODES](../.gitbook/assets/banner-radio.png)
+![RADIO ET CODES](../images/banner-radio.png)
 
 ## Un message, quatre éléments
 

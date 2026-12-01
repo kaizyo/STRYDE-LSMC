@@ -5,7 +5,7 @@ icon: kit-medical
 
 # Soins et RP médical
 
-![SOINS ET RP MÉDICAL](../.gitbook/assets/banner-soins.png)
+![SOINS ET RP MÉDICAL](../images/banner-soins.png)
 
 ## La grille de gravité
 

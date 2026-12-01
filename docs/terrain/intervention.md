@@ -5,7 +5,7 @@ icon: truck-medical
 
 # Protocole S.A.U.V.E.R.
 
-![PROTOCOLE S.A.U.V.E.R.](../.gitbook/assets/banner-intervention.png)
+![PROTOCOLE S.A.U.V.E.R.](../images/banner-intervention.png)
 
 Chaque intervention suit le même ordre, qu'il s'agisse d'une cheville tordue ou d'une fusillade. Retiens six lettres.
 

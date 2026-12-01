@@ -17,10 +17,12 @@ docs/
   terrain/               ← chapitres 4 à 6 (I, M, R)
   discipline/            ← chapitres 7 et 8 (D, sanctions)
   ressources/            ← lexique, modèles, versions
-  .gitbook/assets/       ← logo, couverture, bannières, images des cartes
+  images/                ← logo, couverture, bannières, images des cartes
 outils/
   gen_visuals.py         ← régénère tous les visuels
 ```
+
+> Les images sont dans `docs/images/` et non dans `docs/.gitbook/assets/` : l'envoi par glisser-déposer sur GitHub ignore les fichiers et dossiers dont le nom commence par un point.
 
 ## Modifier le règlement
 
@@ -36,9 +38,9 @@ Le logo d'origine est dans `outils/source/logo-original.png`. Les bannières et 
 
 ```bash
 # 1. détourer le logo (fond blanc -> transparent)
-python3 outils/detourer_logo.py outils/source/logo-original.png docs/.gitbook/assets/lsmc-logo-transparent.png
+python3 outils/detourer_logo.py outils/source/logo-original.png docs/images/lsmc-logo-transparent.png
 # 2. régénérer couverture, bannières, cartes et logos
-python3 outils/gen_visuals.py docs/.gitbook/assets
+python3 outils/gen_visuals.py docs/images
 ```
 
 Les titres, sous-titres et icônes de chaque page sont dans la liste `PAGES` en bas de `gen_visuals.py`. Les couleurs sont en haut du fichier.
@@ -55,6 +57,6 @@ Les couleurs sont relevées sur le logo LSMC.
 | Citron             | `#c2ff6e`                               |
 | Fond nuit          | `#03060b` → `#04110f`                   |
 | Police             | Inter (ExtraBold pour les titres)       |
-| Logo détouré       | `docs/.gitbook/assets/lsmc-logo-transparent.png` |
-| Icône carrée       | `docs/.gitbook/assets/lsmc-logo.png` (favicon, icône du site) |
-| Logo horizontal    | `docs/.gitbook/assets/lsmc-wordmark-light.png` (fond sombre), `lsmc-wordmark-dark.png` (fond clair) |
+| Logo détouré       | `docs/images/lsmc-logo-transparent.png` |
+| Icône carrée       | `docs/images/lsmc-logo.png` (favicon, icône du site) |
+| Logo horizontal    | `docs/images/lsmc-wordmark-light.png` (fond sombre), `lsmc-wordmark-dark.png` (fond clair) |

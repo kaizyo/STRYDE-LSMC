@@ -5,7 +5,7 @@ icon: shield-halved
 
 # Déontologie
 
-![DÉONTOLOGIE](../.gitbook/assets/banner-deontologie.png)
+![DÉONTOLOGIE](../images/banner-deontologie.png)
 
 ## Les articles
 

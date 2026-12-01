@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: LSMC — Règlement intérieur
+  structure:
+    - type: space
+      key: space-lsmc-reglement
+      title: Règlement intérieur LSMC
+      path: reglement
+      default: true
+      content:
+        directory: ./docs
+        language: fr

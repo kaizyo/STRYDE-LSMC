@@ -19,9 +19,3 @@
 
 * [Déontologie](discipline/deontologie.md)
 * [Sanctions](discipline/sanctions.md)
-
-## RESSOURCES
-
-* [Lexique](ressources/lexique.md)
-* [Modèles de documents](ressources/modeles.md)
-* [Historique des versions](ressources/versions.md)

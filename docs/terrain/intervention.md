@@ -5,7 +5,7 @@ icon: truck-medical
 
 # Protocole S.A.U.V.E.R.
 
-![PROTOCOLE S.A.U.V.E.R.](../images/banner-intervention.png)
+![PROTOCOLE S.A.U.V.E.R.](../.gitbook/assets/banner-intervention.png)
 
 Chaque intervention suit le même ordre, qu'il s'agisse d'une cheville tordue ou d'une fusillade. Retiens six lettres.
 
@@ -13,37 +13,37 @@ Chaque intervention suit le même ordre, qu'il s'agisse d'une cheville tordue ou
 {% step %}
 ### S — Signaler et sécuriser
 
-Tu prends l'appel à la radio (`10-4` + ton indicatif) et tu annonces ton arrivée (`10-23`). Avant de descendre du véhicule, tu regardes : tirs, armes, véhicule en feu, foule hostile ? Au moindre doute, c'est une **zone rouge** (voir plus bas).
+Chaque membre doit prendre les appels depuis la tablette et annoncer son arrivée par radio avec le code matricules `10-23`. Avant de quitter le véhicule, il doit évaluer les dangers présents sur les lieux : tirs, armes, véhicules en feu ou foule hostile. Au moindre doute sur la sécurité, la zone doit être considérée comme une **zone rouge** et aucune intervention ne doit être engagée.
 {% endstep %}
 
 {% step %}
 ### A — Aborder le patient
 
-Tu te présentes : « LSMC, on est là pour vous aider. » Un patient conscient peut refuser les soins (`M2`). Un patient inconscient est réputé les accepter.
+À son arrivée, le personnel médical doit se présenter clairement : « LSMC, on est là pour vous aider. ».  si le patient et sur la route il faut le tirer pour le mettre en lieux sur.
 {% endstep %}
 
 {% step %}
 ### U — Urgence : évaluer
 
-Conscience, respiration, saignement. Tu classes le patient sur la [grille de gravité](soins.md) : vert, jaune, orange ou rouge. Plusieurs blessés ? Tu tries : le rouge d'abord, le vert attend.
+À l'arrivée, tu évalues l'état du patient : conscience, respiration et saignements. En présence de plusieurs blessés, tu appliques l'ordre de priorité de prise en charge : **LSPD, Médecin, Gouvernement, Civil, Organisation / Gang**. La prise en charge doit respecter cet ordre de priorité.
 {% endstep %}
 
 {% step %}
 ### V — Vital d'abord
 
-Tu soignes dans l'ordre : respirer, arrêter le saignement, faire repartir le cœur. Chaque geste se joue, au moins trois actions décrites (`M3`).
+Tu soignes dans l'ordre : respirer, arrêter le saignement, faire repartir le cœur. Chaque geste se joue, au moins trois actions décrites.
 {% endstep %}
 
 {% step %}
 ### E — Évacuer
 
-Vert et jaune : soins sur place possibles. Orange et rouge : **hôpital obligatoire**, en ambulance, jamais dans un véhicule personnel. Tu annonces `10-19`.
+Une fois le patient pris en charge, tu l'installes correctement sur le brancard et tu annonces ton départ par radio avec le code `10-19`.
 {% endstep %}
 
 {% step %}
 ### R — Rapport
 
-Orange, rouge, décès, agression d'un membre du LSMC ou intervention avec la LSPD : rapport avant ta fin de service ([modèle](../ressources/modeles.md)).
+À ton arrivée à l'hôpital, tu conduis le patient vers les examens nécessaires (radiographie, IRM, etc.) selon son état. Après analyse des résultats, tu peux faire appel à un médecin spécialiste si sa prise en charge le nécessite.
 {% endstep %}
 {% endstepper %}
 
@@ -60,19 +60,17 @@ flowchart TD
     F -- Oui --> C
 ```
 
-{% hint style="warning" icon="triangle-exclamation" %}
-**Un patient qui meurt pendant que tu attends la LSPD, ce n'est pas ta faute. Un soignant qui fonce sous les balles, si.** Un membre du LSMC à terre, c'est une ambulance de moins pour tout le monde.
-{% endhint %}
+
 
 ## Les articles
 
-| Art. | Règle                              | En clair                                                                                                                                                       |
-| :--: | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `I1` | **Tout passe par la régulation**   | On intervient sur un appel, une alerte ou une demande radio. Jamais sur un SMS privé ou un coup de fil à ton numéro personnel.                                  |
-| `I2` | **Zone rouge**                     | Tu n'entres pas dans une zone de combat active. Tu attends le feu vert de la LSPD ou la fin évidente de la scène.                                              |
-| `I3` | **Pas de réanimation au milieu d'un affrontement** | Relever quelqu'un en pleine fusillade, c'est offrir un avantage de jeu à un camp. Un patient réanimé ne retourne pas dans la scène qui l'a mis à terre. |
-| `I4` | **Neutralité sur scène**           | Tu ne prends parti pour personne. Tu ne donnes aucune position, tu ne transportes ni arme ni objet pour un patient, tu ne passes aucun message.                 |
-| `I5` | **Deux unités par appel**          | Au-delà, il faut une demande de renfort du chef de scène. Les autres restent disponibles pour le prochain appel.                                               |
-| `I6` | **Si on te menace**                | Tu joues la peur, tu coopères, tu ne joues pas les héros. Dès que tu peux, tu lances un `10-99`.                                                                |
-| `I7` | **Rapport**                        | Obligatoire pour les cas listés plus haut, avant la fin du service. Il dit ce qui s'est passé, pas ce qui arrange. Un faux rapport : tolérance zéro.           |
-| `I8` | **Patient sous garde de la LSPD**  | Les soins passent avant l'interrogatoire : l'agent attend. Les menottes restent, sauf nécessité médicale et accord de l'agent.                                  |
+| Règle                                              | En clair                                                                                                                                                                                                                                                              |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <h5>Régulation d'appel</h5>                        | Les interventions doivent obligatoirement provenir d'un appel, d'une alerte ou d'une demande transmise par radio. Toute intervention sollicitée par SMS privé ou par appel sur un numéro personnel est interdite.                                                     |
+| **Zone rouge**                                     | Il est strictement interdit d'entrer dans une zone de combat active. Le personnel médical doit attendre l'autorisation de la LSPD ou la fin confirmée de la scène avant de commencer toute intervention.                                                              |
+| **Pas de réanimation au milieu d'un affrontement** | Relever quelqu'un en pleine fusillade, c'est offrir un avantage de jeu à un camp. Un patient réanimé ne retourne pas dans la scène qui l'a mis à terre appelle un papillon.                                                                                           |
+| **Neutralité sur scène**                           | Tu ne prends parti pour personne. Tu ne donnes aucune position, tu ne transportes ni arme ni objet pour un patient, tu ne passes aucun message.                                                                                                                       |
+| **Deux unités par appel**                          | Toute intervention nécessitant des effectifs supplémentaires doit faire l'objet d'une demande de renfort auprès des haut grader Les autres membres restent disponibles pour assurer les prochains appels et interventions.                                            |
+| **Si on te menace**                                | <h4><strong>Comportement en situation dangereuse</strong></h4><p>Chaque membre doit respecter le danger, adopter un comportement réaliste et coopérer face aux menaces. Il est strictement interdit de jouer les héros ou de mettre sa vie en danger inutilement.</p> |
+| **Rapport**                                        | Obligatoire pour les cas listés plus haut, avant la fin du service. Il dit ce qui s'est passé, pas ce qui arrange. Un faux rapport : tolérance zéro.                                                                                                                  |
+| **Patient sous garde de la LSPD**                  | Les soins passent avant l'interrogatoire : l'agent attend. Les menottes restent, sauf nécessité médicale et accord de l'agent.                                                                                                                                        |

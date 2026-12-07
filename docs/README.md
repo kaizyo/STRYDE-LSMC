@@ -35,31 +35,43 @@ layout:
 {% column width="58%" %}
 ## Bienvenue au LSMC.
 
-Ici, on ne porte pas l'uniforme pour le style. On le porte parce qu'à l'autre bout de la radio, quelqu'un est en train de perdre du sang.
+Ici, on ne porte pas l'uniforme pour le style. On le porte parce qu'à l'autre bout de la radio, quelqu'un est en train de perdre mourire.
 
 Ce règlement dit comment on travaille, ce qu'on attend de toi et ce qui se passe quand on ne le respecte pas. Il est court, il est clair, et il s'applique à tout le monde, du stagiaire à la direction.
 {% endcolumn %}
 
 {% column width="42%" %}
-{% hint style="info" icon="circle-info" %}
-**Ce règlement complète celui de Stryde RP, il ne le remplace pas.** Si les deux se contredisent, c'est le règlement du serveur qui s'applique.
-{% endhint %}
 
-{% hint style="danger" icon="triangle-exclamation" %}
-**Personne ne peut dire « je ne savais pas ».** Entrer au LSMC, c'est accepter ce règlement, y compris ses mises à jour.
-{% endhint %}
+
+
 {% endcolumn %}
 {% endcolumns %}
 
 ## Le serment
 
-> **Je soigne sans choisir.** Civil, agent ou criminel : un patient reste un patient.
+> ## SERMENT DU PERSONNEL MÉDICAL
 >
-> **Je me tais.** Ce que j'apprends au chevet d'un patient reste au chevet.
+> **Los Santos Medical Center**
 >
-> **Je ne mens pas.** Ni dans mes rapports, ni à ma hiérarchie.
+> Moi, membre du personnel médical du LSMC, m'engage solennellement à exercer mes fonctions avec sérieux, respect et professionnalisme.
 >
-> **Je porte l'uniforme, il ne me porte pas.** Un grade est une responsabilité, pas un passe-droit.
+> Je m'engage à porter assistance à toute personne dans le besoin, sans distinction d'appartenance, de statut ou de relation personnelle, en respectant les priorités de prise en charge.
+>
+> Je m'engage à respecter la hiérarchie, les consignes de mes supérieurs ainsi que les limites de mes compétences et de mon grade.
+>
+> Je m'engage à respecter la confidentialité médicale, à protéger les informations des patients et à ne jamais utiliser ma fonction à des fins personnelles.
+>
+> Je m'engage à respecter les protocoles médicaux, à effectuer chaque soin avec sérieux et à ne jamais négliger une intervention.
+>
+> Je m'engage à assurer la sécurité de mes collègues, des patients et de moi-même, en respectant les procédures lors des interventions dangereuses.
+>
+> Je m'engage à rester impartial, honnête et responsable dans l'exercice de mes fonctions, à signaler toute faute grave et à ne jamais couvrir un comportement contraire au règlement.
+>
+> **Je reconnais que mon uniforme représente le LSMC et que mon comportement engage la responsabilité de l'ensemble du personnel médical.**
+>
+> En prononçant ce serment, j'accepte les responsabilités liées à ma fonction et m'engage à respecter le règlement intérieur de l'établissement.
+>
+>
 
 ## Commence ici
 
